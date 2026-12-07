@@ -531,6 +531,12 @@ h1.headerImgTitle, h1.mainImgTitle {
     vertical-align: middle;
 }
 
+.lastUpdated {
+    padding-top: 12px;
+    font-size: 11px;
+    opacity: .5;
+}
+
 .footerHead {
     text-transform: uppercase;
     padding-bottom: 6px;

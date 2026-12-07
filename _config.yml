@@ -1,4 +1,5 @@
 title: Rising High
+timezone: Europe/Amsterdam # for the "Last updated" date in the footer
 # baseurl is left unset: on GitHub Pages, jekyll-github-metadata sets it
 # ("/rising-high" at force-elektro.github.io, "" once the custom domain is active).
 defaults:
