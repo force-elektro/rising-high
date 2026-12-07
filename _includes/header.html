@@ -1,0 +1,10 @@
+<div>
+	<div class="headerImg">
+		<div id="HeaderImgChild"{% if page.header_image %} class="headerImgSrc{{ page.header_image }}"{% endif %}></div>
+		{% include nav.html %}
+		<div class="headerImgTitleWrapper fadeIn">
+			<h1 class="headerImgTitle">{{ page.header_title }}</h1>
+		</div>
+	</div>
+</div>
+{% include sidenav.html %}

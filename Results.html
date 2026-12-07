@@ -1,0 +1,60 @@
+---
+title: 'Results'
+description: 'Final standings and spirit winners of every Rising High ultimate frisbee tournament since 2010.'
+nav: 'results'
+header_title: 'Results'
+header_image: 'Results'
+scripts: [Results]
+---
+	<div class="wrapper">
+		{% include header.html %}
+		
+		<div class="main ">
+			<div class="mainLeft">
+
+				<div class="mainContent secondFontHead ">
+				    <div class="mainContentHead">Results</div>
+					<div class="mainContentText mainTextColor">
+					    
+					<div class="mainContentSubHead">LIVE Results</div>
+					<div class="mainContentText mainTextColor">
+					    Find the results of the latest edition on <a class="alink" href="https://ultie.org/rising-high-2026/standing" target="_blank">ultie.org</a>.
+					</div>    
+					
+					<div class="mainContentSubHead">Results of the Past</div>
+					<div class="mainContentText mainTextColor">
+						<!-- Below are the results from the past few years! -->
+					</div>
+					</div>
+					<div>
+					    
+					    <!-- Below you can add new years and new data. Just copy everything that is below the <tr class="header"> and past it above the most recent year.  -->
+					    
+					   <div class="container mainTextColor">
+                            <table class="tableR table-res">
+                                {% include results/2026.html %}
+                                {% include results/2025.html %}
+                                {% include results/2024.html %}
+                                {% include results/2023.html %}
+                            	{% include results/2022.html %}
+                            	{% include results/2019.html %}
+                                {% include results/2018.html %}
+                                {% include results/2017.html %}
+                                {% include results/2016.html %}
+                                {% include results/2015.html %}
+                                {% include results/2014.html %}
+                                {% include results/2013.html %}
+                                {% include results/2012.html %}
+                                {% include results/2011.html %}
+                                {% include results/2010.html %}
+                          </table>
+                        </div>
+					</div>
+				</div>
+			</div>
+			<div class="mainRight">
+				{% include mainright.html %}
+		    </div>
+		</div>
+		{% include footer.html %}
+	</div>

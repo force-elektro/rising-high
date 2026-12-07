@@ -1,0 +1,19 @@
+<div class="header shadow fadeIn">
+	<div class="headerWrapper">
+		<div class="menuBtn" onclick="openNav()">&#8801;</div>
+		<div class="logoTitle">
+			<a class="noTextDec" href="{{ site.baseurl }}/">
+				<div class="headerTitle">RISING HIGH</div>
+			</a>
+		</div>
+		<div class="nav">
+			<div class="navMenu secondFontHead">
+{%- for item in site.data.nav %}
+				<div class="dropdown">
+					<a id="{{ item.id }}BTN" class="link{% if page.nav == item.id %} active{% endif %}" href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
+				</div>
+{%- endfor %}
+			</div>
+		</div>
+	</div>
+</div>

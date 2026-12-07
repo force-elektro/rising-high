@@ -1,0 +1,14 @@
+title: Rising High
+# baseurl is left unset: on GitHub Pages, jekyll-github-metadata sets it
+# ("/rising-high" at force-elektro.github.io, "" once the custom domain is active).
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - _archive

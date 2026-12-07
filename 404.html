@@ -1,0 +1,28 @@
+---
+title: 'Page not found'
+description: 'This page does not exist.'
+header_title: 'Page not found'
+header_image: 'About'
+noindex: true
+permalink: /404.html
+---
+	<div class="wrapper">
+		{% include header.html %}
+
+		<div class="main ">
+			<div class="mainLeft">
+
+				<div class="mainContent secondFontHead ">
+					<div class="mainContentHead">This page does not exist</div>
+					<div class="mainContentText mainTextColor">
+						The page you were looking for has moved or was removed.<br><br>
+						Go to the <a class="alink" href="{{ site.baseurl }}/">home page</a>, or see <a class="alink" href="{{ site.baseurl }}/2027">Rising High 2027</a>.
+					</div>
+				</div>
+			</div>
+			<div class="mainRight">
+				{% include mainright.html %}
+			</div>
+			{% include footer.html %}
+		</div>
+	</div>

@@ -1,0 +1,25 @@
+<div id="overlay" onclick="closeNav()"></div>
+<div id="mySidenav" class="sidenav">
+	<div class="dispTable fullWidth">
+		<div class="sidenavHeader sidenavItem">
+			<div class="sidenavItemText">Rising High</div>
+		</div>
+		<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">
+			<div>&times;</div>
+		</a>
+	</div>
+	<div class="divider"></div>
+	<a href="{{ site.baseurl }}/" class="noTextDec">
+		<div class="sidenavItem sidenavLink">
+			<div class="sidenavItemText secondFontHead">Home</div>
+		</div>
+	</a>
+{%- for item in site.data.nav %}
+	<div class="divider"></div>
+	<a href="{{ site.baseurl }}{{ item.url }}" class="noTextDec">
+		<div class="sidenavItem sidenavLink">
+			<div class="sidenavItemText secondFontHead">{{ item.title }}</div>
+		</div>
+	</a>
+{%- endfor %}
+</div>
